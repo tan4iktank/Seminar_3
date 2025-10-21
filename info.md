@@ -33,4 +33,8 @@ Git add
 Для того, чтобы добавить ветку в текущую ветку используется команда *git merge <name branch>*
 
 Удаление веток 
+
 Для удаления ветки ввести команду "git branch -d 'name branch'"
+
+Работа с картинками
+![картинка](https://s00.yaplakal.com/pics/pics_original/9/9/2/19853299.jpg)
