@@ -26,3 +26,6 @@ Git add
 
 ### Работа с картинками
 ![картинка](https://s00.yaplakal.com/pics/pics_original/9/9/2/19853299.jpg)
+
+### Работа с сылками
+[Работа с markdown](https://wiki.miem.hse.ru/docs/miem-digital/wiki/markdown) 
